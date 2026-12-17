@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Account meter",
+    "description": "Shows your live DeepSeek account balance in the session header and the account balance spent in the completed-turn action row, alongside the turn's token usage. Balance and spend come from your signed-in DeepSeek account; the per-turn figure compares the account balance (and platform cumulative spend when available) before the turn with the value after settlement, so turns that predate the widget or have no samples yet show a dash. Requires the DeepSeek account model provider. Turning the plugin off removes both displays."
+  }
+}

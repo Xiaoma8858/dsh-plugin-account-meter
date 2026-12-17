@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Account meter">
+  <defs>
+    <linearGradient id="am-wallet" x1="5" y1="8" x2="31" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4D7BF0"/>
+      <stop offset="1" stop-color="#2B56C7"/>
+    </linearGradient>
+    <linearGradient id="am-coin" x1="22" y1="6" x2="32" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD978"/>
+      <stop offset="1" stop-color="#F0AE3C"/>
+    </linearGradient>
+  </defs>
+  <circle cx="27" cy="11.5" r="6" fill="url(#am-coin)"/>
+  <circle cx="27" cy="11.5" r="3.1" fill="none" stroke="#FFF1C8" stroke-width="1.2"/>
+  <rect x="4.5" y="10.5" width="27" height="19" rx="5.5" fill="url(#am-wallet)"/>
+  <path d="M31.5 16.75h-7.4a4.25 4.25 0 0 0 0 8.5h7.4" fill="none" stroke="#1E43A8" stroke-width="4.2" stroke-linecap="round"/>
+  <rect x="22.6" y="16.6" width="9.2" height="8.8" rx="3.7" fill="#1D3F9E"/>
+  <circle cx="28.3" cy="21" r="1.55" fill="#F7FAFF"/>
+</svg>
